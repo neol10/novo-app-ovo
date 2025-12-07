@@ -1,0 +1,7 @@
+{
+  "name": "App do Ovo",
+  "description": "Aplicativo completo para venda e entrega de ovos com painel administrativo e interface para clientes.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

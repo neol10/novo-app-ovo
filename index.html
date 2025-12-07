@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>App do Ovo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#F2C94C', // Amarelo Ovo
+              secondary: '#A56A43', // Marrom
+              background: '#F9FAFB', // Cinza claro
+              surface: '#FFFFFF',
+            }
+          }
+        }
+      }
+    </script>
+    <!-- Lucide Icons via unpkg for lightweight usage without massive bundle -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.556.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1"
+  }
+}
+</script>
+</head>
+  <body class="bg-background text-gray-800 antialiased selection:bg-primary selection:text-secondary">
+    <div id="root"></div>
+  </body>
+</html>
